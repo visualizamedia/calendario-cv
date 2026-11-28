@@ -590,7 +590,9 @@
   "confirmado": true,
   "aplazado": false,
   "proviene": "",
-  "arbitros": [],
+  "arbitros": [
+   "GUILLERMO LUCIO GARCIA"
+  ],
   "anotador": "JULIA DURAN GONZALEZ"
  },
  {
