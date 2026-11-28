@@ -84,6 +84,17 @@ CLUBES = [
         ],
     },
     {
+        # Comparte el grupo 226 con Villalba: el mismo partido sale en los dos feeds,
+        # que en Google son calendarios distintos y no se pisan.
+        "slug": "madrid-chamberi",
+        "nombre": "CV Madrid Chamberí",
+        "clave": "madrid chamberi",
+        "ids": {RFEVB: "9495"},
+        "grupos": [
+            ("Femenino SF2 - Grupo C", RFEVB, 226),
+        ],
+    },
+    {
         # Voley playa: otro club distinto del CV Majadahonda de pista, con su propio id
         # nacional. Un partido de la LNVP son varios duelos de parejas y la federacion
         # no publica su resultado por la API, solo el calendario; los cuatro huecos de

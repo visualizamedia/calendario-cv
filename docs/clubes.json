@@ -21,6 +21,13 @@
   "ics": "guadarrama.ics"
  },
  {
+  "slug": "madrid-chamberi",
+  "nombre": "CV Madrid Chamberí",
+  "clave": "madrid chamberi",
+  "json": "madrid-chamberi.json",
+  "ics": "madrid-chamberi.ics"
+ },
+ {
   "slug": "majadahonda-playa",
   "nombre": "CV Majadahonda voley playa",
   "clave": "majadahonda",

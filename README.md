@@ -1,18 +1,20 @@
 # Calendario de partidos de voleibol
 
 Genera un calendario por club con los partidos de sus equipos, a partir de las
-APIs publicas de la RFEVB y la Federacion de Madrid. Ahora mismo hay cuatro:
+APIs publicas de la RFEVB y la Federacion de Madrid. Ahora mismo hay cinco:
 
 | Club | Equipos | Feed |
 |---|---|---|
 | CV Collado Villalba | los cuatro del club | `calendario.ics` |
 | CV Majadahonda | senior femenino A | `majadahonda.ics` |
 | CV Guadarrama | senior femenino Negro | `guadarrama.ics` |
+| CV Madrid Chamberí | femenino SF2 Grupo C | `madrid-chamberi.ics` |
 | CV Majadahonda voley playa | femenino LNVP 1a Division | `majadahonda-playa.ics` |
 
 La web es una sola pagina con un selector de club. Cada club tiene su propia
 direccion para guardarla en marcadores: `?club=collado-villalba`,
-`?club=majadahonda`, `?club=guadarrama`, `?club=majadahonda-playa`.
+`?club=majadahonda`, `?club=guadarrama`, `?club=madrid-chamberi`,
+`?club=majadahonda-playa`.
 
 ## Puesta en marcha
 
@@ -31,10 +33,11 @@ Otros calendarios → Añadir por URL:
 https://<usuario>.github.io/<repo>/calendario.ics     # CV Collado Villalba
 https://<usuario>.github.io/<repo>/majadahonda.ics    # CV Majadahonda
 https://<usuario>.github.io/<repo>/guadarrama.ics     # CV Guadarrama
+https://<usuario>.github.io/<repo>/madrid-chamberi.ics     # CV Madrid Chamberí
 https://<usuario>.github.io/<repo>/majadahonda-playa.ics   # CV Majadahonda voley playa
 ```
 
-Son cuatro calendarios independientes: puedes suscribirte a uno o a varios, y
+Son cinco calendarios independientes: puedes suscribirte a uno o a varios, y
 en Google aparecen como calendarios separados que se pueden ocultar por
 separado.
 
@@ -114,6 +117,7 @@ Todo esto lo cubre `python fetch.py --demo`, que es el primer paso de la accion.
 | Majadahonda | | ~~Senior Fem. 1a Aut. Zonal Grupo A (equipo B)~~ retirado | intranet.fmvoley.com | 34222 |
 | Guadarrama | 155 Madrid | Senior Fem. 1a Aut. Zonal Grupo A (Negro) | intranet.fmvoley.com | 34222 |
 | Guadarrama | | ~~Senior Fem. 2a Aut. Zonal Unico (Rojo)~~ retirado | intranet.fmvoley.com | 34229 |
+| Madrid Chamberí | 9495 RFEVB | Femenino SF2 Grupo C | rfevb.fontventa.com | 226 |
 | Majadahonda voley playa | 9366 RFEVB | LNVP Primera Division Femenina Unico | intranet.esvoley.es | 486 |
 | Majadahonda voley playa | | ~~Semifinal A / Semifinal B / Final~~ sin equipos todavia | intranet.esvoley.es | 487 / 488 / 489 |
 
@@ -123,9 +127,11 @@ recuperarlos descomentandolas.
 
 Ni Majadahonda ni Guadarrama tienen equipo senior femenino de pista en
 competicion nacional, asi que esos dos calendarios solo usan la API de la
-federacion madrileña. Un mismo `grupoId` puede aparecer en dos clubes (Villalba y
-Majadahonda A comparten el 34075); lo que no puede es repetirse dentro de un
-club, y `recoge` lo comprueba.
+federacion madrileña. Un mismo `grupoId` puede aparecer en dos clubes (Villalba
+y Majadahonda A comparten el 34075, y Villalba y Madrid Chamberí el 226); lo
+que no puede es repetirse dentro de un club, y `recoge` lo comprueba. Cuando
+dos clubes seguidos se enfrentan, el partido sale en los dos feeds, cada uno
+con su filtro de casa: en Google son calendarios distintos y no se pisan.
 
 El CV Majadahonda de voley playa es otro club, con su propio id nacional
 (9366), y va en un calendario aparte. Su liga vive en `intranet.esvoley.es`,
