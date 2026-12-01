@@ -630,6 +630,22 @@
   "anotador": ""
  },
  {
+  "id": "33941-57341",
+  "competicion": "Junior Fem. 1a Aut. Preferente - Unico",
+  "jornada": "10",
+  "fecha": "2026-12-11",
+  "hora": "20:30",
+  "local": "CV LAS ROZAS A",
+  "visitante": "CV COLLADO VILLALBA",
+  "pabellon": "CENTRO DEPORTIVO Y CULTURAL - LA MARAZUELA",
+  "casa": false,
+  "confirmado": true,
+  "aplazado": false,
+  "proviene": "",
+  "arbitros": [],
+  "anotador": ""
+ },
+ {
   "id": "34075-58124",
   "competicion": "Senior Fem. 2a Aut. Preferente - Grupo A",
   "jornada": "9",
@@ -661,22 +677,6 @@
   "arbitros": [
    "MARIA DEL MAR VIDAL FLORES"
   ],
-  "anotador": ""
- },
- {
-  "id": "33941-57341",
-  "competicion": "Junior Fem. 1a Aut. Preferente - Unico",
-  "jornada": "10",
-  "fecha": "2026-12-13",
-  "hora": null,
-  "local": "CV LAS ROZAS A",
-  "visitante": "CV COLLADO VILLALBA",
-  "pabellon": "",
-  "casa": false,
-  "confirmado": false,
-  "aplazado": false,
-  "proviene": "",
-  "arbitros": [],
   "anotador": ""
  },
  {
