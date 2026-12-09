@@ -131,7 +131,9 @@
   "confirmado": true,
   "aplazado": false,
   "proviene": "",
-  "arbitros": [],
+  "arbitros": [
+   "FELICIA ANGELICA BALAJ ALBU"
+  ],
   "anotador": ""
  },
  {
