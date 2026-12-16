@@ -168,7 +168,9 @@
   "confirmado": true,
   "aplazado": false,
   "proviene": "",
-  "arbitros": [],
+  "arbitros": [
+   "GONZALO HERNANDEZ DE DIEGO"
+  ],
   "anotador": ""
  },
  {
