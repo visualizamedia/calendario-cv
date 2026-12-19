@@ -780,8 +780,11 @@
   "confirmado": true,
   "aplazado": false,
   "proviene": "",
-  "arbitros": [],
-  "anotador": ""
+  "arbitros": [
+   "FELICIA ANGELICA BALAJ ALBU",
+   "RADOMIR KAMENOV HADZHIPETEV"
+  ],
+  "anotador": "EVA ANDREEA RAMOS DOBRE"
  },
  {
   "id": "34075-58137",
