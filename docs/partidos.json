@@ -768,25 +768,6 @@
   "anotador": ""
  },
  {
-  "id": "34075-58122",
-  "competicion": "Senior Fem. 2a Aut. Preferente - Grupo A",
-  "jornada": "8",
-  "fecha": "2026-12-21",
-  "hora": "20:45",
-  "local": "CIRCE FISIOTERAPIA CV COLLADO VILLALBA",
-  "visitante": "CLUB VOLEIBOL TORRELODONES B",
-  "pabellon": "ANTONIO MACHADO, COLEGIO",
-  "casa": true,
-  "confirmado": true,
-  "aplazado": false,
-  "proviene": "",
-  "arbitros": [
-   "FELICIA ANGELICA BALAJ ALBU",
-   "RADOMIR KAMENOV HADZHIPETEV"
-  ],
-  "anotador": "EVA ANDREEA RAMOS DOBRE"
- },
- {
   "id": "34075-58137",
   "competicion": "Senior Fem. 2a Aut. Preferente - Grupo A",
   "jornada": "11",
@@ -1244,6 +1225,22 @@
   "visitante": "COX CV Collado Villalba",
   "pabellon": "POLIDEPORTIVO BARRIO DE LAS FLORES",
   "casa": false,
+  "confirmado": true,
+  "aplazado": false,
+  "proviene": "",
+  "arbitros": [],
+  "anotador": ""
+ },
+ {
+  "id": "34075-58122",
+  "competicion": "Senior Fem. 2a Aut. Preferente - Grupo A",
+  "jornada": "8",
+  "fecha": "2027-02-28",
+  "hora": "19:00",
+  "local": "CIRCE FISIOTERAPIA CV COLLADO VILLALBA",
+  "visitante": "CLUB VOLEIBOL TORRELODONES B",
+  "pabellon": "TORRELODONES, POLIDEPORTIVO MUNICIPAL",
+  "casa": true,
   "confirmado": true,
   "aplazado": false,
   "proviene": "",
