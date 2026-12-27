@@ -828,7 +828,9 @@
   "confirmado": true,
   "aplazado": false,
   "proviene": "",
-  "arbitros": [],
+  "arbitros": [
+   "PAULA BRISSON GIL"
+  ],
   "anotador": ""
  },
  {
