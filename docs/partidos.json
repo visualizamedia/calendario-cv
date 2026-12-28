@@ -894,7 +894,9 @@
   "confirmado": true,
   "aplazado": false,
   "proviene": "",
-  "arbitros": [],
+  "arbitros": [
+   "JORGE JUAN LAVIN GONZALEZ"
+  ],
   "anotador": ""
  },
  {
