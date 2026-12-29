@@ -238,7 +238,9 @@
   "confirmado": true,
   "aplazado": false,
   "proviene": "",
-  "arbitros": [],
+  "arbitros": [
+   "GLORIA OSUNA MARTÍN"
+  ],
   "anotador": ""
  },
  {
